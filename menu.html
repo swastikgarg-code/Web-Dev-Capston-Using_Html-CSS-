@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiffin Rush | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Tiffin Rush home">YumKart</a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="index.html#offers">Offers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="auth-buttons">
+      <a href="#" class="btn btn-outline">Login</a>
+      <a href="#" class="btn btn-primary">Sign Up</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-intro">
+      <h1>Our menu</h1>
+      <p>Filter by type, then pick the dishes you want to order.</p>
+    </section>
+
+    <!-- MENU: filter buttons (visual only) + dish cards -->
+    <section class="section">
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button type="button" class="filter active">All</button>
+        <button type="button" class="filter">Pizza</button>
+        <button type="button" class="filter">Burgers</button>
+        <button type="button" class="filter">Desserts</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-item">
+          <span class="menu-icon" aria-hidden="true">🍕</span>
+          <div>
+            <h3>Margherita Pizza</h3>
+            <p class="muted">Tomato, mozzarella and basil</p>
+          </div>
+          <p class="price">₹249</p>
+        </article>
+        <article class="menu-item">
+          <span class="menu-icon" aria-hidden="true">🍕</span>
+          <div>
+            <h3>Pepperoni Pizza</h3>
+            <p class="muted">Spicy pepperoni and cheese</p>
+          </div>
+          <p class="price">₹299</p>
+        </article>
+        <article class="menu-item">
+          <span class="menu-icon" aria-hidden="true">🍔</span>
+          <div>
+            <h3>Classic Burger</h3>
+            <p class="muted">Beef patty, cheese and lettuce</p>
+          </div>
+          <p class="price">₹179</p>
+        </article>
+        <article class="menu-item">
+          <span class="menu-icon" aria-hidden="true">🍔</span>
+          <div>
+            <h3>Chicken Burger</h3>
+            <p class="muted">Crispy chicken with mayo</p>
+          </div>
+          <p class="price">₹199</p>
+        </article>
+        <article class="menu-item">
+          <span class="menu-icon" aria-hidden="true">🍰</span>
+          <div>
+            <h3>Chocolate Cake</h3>
+            <p class="muted">Rich, moist and creamy</p>
+          </div>
+          <p class="price">₹149</p>
+        </article>
+        <article class="menu-item">
+          <span class="menu-icon" aria-hidden="true">🍮</span>
+          <div>
+            <h3>Gulab Jamun</h3>
+            <p class="muted">Two pieces in sugar syrup</p>
+          </div>
+          <p class="price">₹89</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Help</a>
+      <a href="#">Terms</a>
+    </div>
+    <p>2026 YumKart. Designed and built by <strong>Swastik</strong>.</p>
+  </footer>
+
+</body>
+</html>
