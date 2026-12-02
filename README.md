@@ -63,6 +63,7 @@ tiffin-rush/
 2. Double-click `index.html` to open the site in your browser.
 3. Use the menu at the top to move between pages.
 4. Resize the window to check the responsive layout.
+5. Or copy this link and try <= https://swastikgarg-code.github.io/Web-Dev-Capston-Using_Html-CSS-/ =>
 
 To publish online (optional), upload the folder to GitHub and turn on GitHub Pages.
 
